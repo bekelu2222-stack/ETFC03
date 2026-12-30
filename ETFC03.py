@@ -689,8 +689,8 @@ class Handler(BaseHTTPRequestHandler):
         destination = "/admin" if is_admin else ("/deposit" if form.get("kind") == "deposit" else "/withdraw" if form.get("kind") == "withdrawal" else "/")
         self.go(destination, message)
 
-
 if __name__ == "__main__":
-    print("Game:  http://127.0.0.1:8000")
-    print("Admin: http://127.0.0.1:8000/admin")
-    ThreadingHTTPServer(("127.0.0.1", 8000), Handler).serve_forever()
+    port = int(os.environ.get("PORT", 8000))
+    print("ETFC 003 server starting...")
+    server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
+    server.serve_forever()
