@@ -470,7 +470,7 @@ def game_page(message, user_id=None):
         )
         body += (f'<p class="center">{escape(user["name"])}</p><form method="post" action="/logout">'
                  '<button>Log out</button></form>')
-    body += '<p class="center"><a href="/admin">Admin</a></p>'
+    
     return layout(message, body)
 
 
