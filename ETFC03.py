@@ -301,6 +301,7 @@ def picture(fighter):
 
 def layout(message, body):
     return f"""<!doctype html>
+    <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fight Night Picks</title>
